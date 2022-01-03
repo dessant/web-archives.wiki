@@ -11,5 +11,7 @@ Web Archives supports a diverse set of archive and cache sources, which can be t
 - [Gigablast Cache](https://www.gigablast.com)
 - [Qihoo 360 Search Snapshot](https://www.so.com)
 - [Baidu Snapshot](https://www.baidu.com)
+- [Yahoo Cache](https://search.yahoo.com)
 - [Yahoo Japan Cache](https://search.yahoo.co.jp)
 - [Megalodon](https://megalodon.jp)
+- [Mail.ru Cache](https://go.mail.ru)
