@@ -1,4 +1,4 @@
-This guide has been tested on Ubuntu 20.04, with Bash.
+This guide has been tested on Ubuntu 22.04, with Bash.
 
 ## Preparing the Environment
 
@@ -10,7 +10,7 @@ Open the console, install Git and nvm.
 ```shell
 sudo apt-get update && sudo apt-get install -y build-essential git
 
-wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
+wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
 source ~/.bashrc
 ```
 
@@ -25,7 +25,7 @@ git --version && nvm --version
 The build process consists of cloning the repository,
 installing the dependencies, and building the extension.
 
-Open the console, build the extension for the intended browsers.
+Open the console, build the extension for the intended browser.
 
 ```shell
 # clone repository (replace <version>)
@@ -33,7 +33,7 @@ git clone --depth 1 --branch v<version> https://github.com/dessant/web-archives.
 cd web-archives
 
 # install Node.js
-nvm install
+nvm install --legacy-peer-deps
 
 # install dependencies
 npm install
