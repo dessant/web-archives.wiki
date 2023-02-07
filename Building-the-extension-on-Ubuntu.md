@@ -33,10 +33,10 @@ git clone --depth 1 --branch v<version> https://github.com/dessant/web-archives.
 cd web-archives
 
 # install Node.js
-nvm install --legacy-peer-deps
+nvm install
 
 # install dependencies
-npm install
+npm install --legacy-peer-deps
 
 # build for Chrome
 npm run build:prod:zip:chrome
