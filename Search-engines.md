@@ -8,6 +8,5 @@ Web Archives supports a diverse set of archive and cache sources, which can be t
 - [Yandex Cache](https://www.yandex.com)
 - [Archive.is](https://archive.is)
 - [Memento Time Travel](https://timetravel.mementoweb.org)
-- [Gigablast Cache](https://www.gigablast.com)
 - [Yahoo Cache](https://search.yahoo.com)
 - [Megalodon](https://megalodon.jp)
