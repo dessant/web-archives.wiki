@@ -12,8 +12,8 @@ Open the console as the current user, install
 Git and Node.js with winget.
 
 ```shell
-winget install -e -s winget --id Git.Git --version 2.39.1
-winget install -e -s winget --id OpenJS.NodeJS.LTS --version 18.13.0
+winget install -e -s winget --id Git.Git
+winget install -e -s winget --id OpenJS.NodeJS.LTS --version 18.16.0
 ```
 
 Close and reopen the console as the current user,
