@@ -10,3 +10,5 @@ Web Archives supports a diverse set of archive and cache sources, which can be t
 - [Memento Time Travel](https://timetravel.mementoweb.org)
 - [Yahoo Cache](https://search.yahoo.com)
 - [Megalodon](https://megalodon.jp)
+- [Perma.cc](https://perma.cc)
+- [Ghostarchive](https://ghostarchive.org)
