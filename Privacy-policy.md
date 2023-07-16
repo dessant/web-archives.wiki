@@ -10,5 +10,7 @@ The extension sends the URL you select during a search to the requested service.
 - [Memento Time Travel](https://timetravel.mementoweb.org)
 - [Yahoo Cache](https://search.yahoo.com)
 - [Megalodon](https://megalodon.jp)
+- [Perma.cc](https://perma.cc)
+- [Ghostarchive](https://ghostarchive.org)
 
 The project is not affiliated with the supported services. Consult the privacy policies of the respective services to learn more about how your data is handled.
