@@ -12,5 +12,6 @@ The extension sends the URL you select during a search to the requested service.
 - [Megalodon](https://megalodon.jp)
 - [Perma.cc](https://perma.cc)
 - [Ghostarchive](https://ghostarchive.org)
+- [WebCite](https://webcitation.org)
 
 The project is not affiliated with the supported services. Consult the privacy policies of the respective services to learn more about how your data is handled.
