@@ -12,3 +12,4 @@ Web Archives supports a diverse set of archive and cache sources, which can be t
 - [Megalodon](https://megalodon.jp)
 - [Perma.cc](https://perma.cc)
 - [Ghostarchive](https://ghostarchive.org)
+- [WebCite](https://webcitation.org)
