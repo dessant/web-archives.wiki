@@ -3,7 +3,6 @@ The developer does not collect any personal data from this extension.
 The extension sends the URL you select during a search to the requested service. The following services are supported:
 
 - [Wayback Machine](https://web.archive.org)
-- [Bing Cache](https://www.bing.com)
 - [Yandex Cache](https://www.yandex.com)
 - [Archive.is](https://archive.is)
 - [Memento Time Travel](https://timetravel.mementoweb.org)
