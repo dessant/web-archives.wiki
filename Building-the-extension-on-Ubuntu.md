@@ -1,4 +1,4 @@
-This guide has been tested on Ubuntu 22.04, with Bash.
+This guide has been tested on Ubuntu 24.04, with Bash.
 
 ## Preparing the Environment
 
@@ -10,7 +10,7 @@ Open the console, install Git and nvm.
 ```shell
 sudo apt update && sudo apt install -y build-essential git
 
-wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash
 source ~/.bashrc
 ```
 
