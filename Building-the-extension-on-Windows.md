@@ -1,4 +1,4 @@
-This guide has been tested on Windows 10 Pro 64-bit, version 22H2,
+This guide has been tested on Windows 11 Pro, version 25H2,
 with Command Prompt and PowerShell.
 
 ## Preparing the Environment
@@ -13,7 +13,7 @@ Git and Node.js with winget.
 
 ```shell
 winget install -e -s winget --id Git.Git
-winget install -e -s winget --id OpenJS.NodeJS.LTS --version 22.12.0
+winget install -e -s winget --id OpenJS.NodeJS.LTS --version 24.13.0
 ```
 
 Close and reopen the console as the current user,
