@@ -5,10 +5,10 @@ The extension sends the URL you select during a search to the requested service.
 - [Wayback Machine](https://web.archive.org)
 - [Yandex Cache](https://www.yandex.com)
 - [Archive.is](https://archive.is)
-- [Memento Time Travel](https://timetravel.mementoweb.org)
 - [Megalodon](https://megalodon.jp)
 - [Perma.cc](https://perma.cc)
 - [Ghostarchive](https://ghostarchive.org)
 - [WebCite](https://webcitation.org)
+- [Software Heritage](https://archive.softwareheritage.org)
 
 The project is not affiliated with the supported services. Consult the privacy policies of the respective services to learn more about how your data is handled.
