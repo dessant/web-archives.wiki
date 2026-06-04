@@ -1,5 +1,8 @@
-This guide has been tested on Windows 11 Pro, version 25H2,
-with Command Prompt and PowerShell.
+This guide has been tested in the following environment:
+
+* Operating system: Windows 11 Pro, version 25H2
+* CPU architecture: x64
+* CLI: Command Prompt or PowerShell
 
 ## Preparing the Environment
 
@@ -13,7 +16,7 @@ Git and Node.js with winget.
 
 ```shell
 winget install -e -s winget --id Git.Git
-winget install -e -s winget --id OpenJS.NodeJS.LTS --version 24.13.0
+winget install -e -s winget --id OpenJS.NodeJS.LTS --version 24.16.0
 ```
 
 Close and reopen the console as the current user,
@@ -37,7 +40,7 @@ git clone --depth 1 --branch v<version> https://github.com/dessant/web-archives.
 cd web-archives
 
 # install dependencies
-npm install --legacy-peer-deps
+npm ci
 
 # build for Chrome
 npm run build:prod:zip:chrome
