@@ -1,4 +1,8 @@
-This guide has been tested on Ubuntu 24.04, with Bash.
+This guide has been tested in the following environment:
+
+* Operating system: Ubuntu 24.04
+* CPU architecture: x64
+* CLI: Bash
 
 ## Preparing the Environment
 
@@ -36,7 +40,7 @@ cd web-archives
 nvm install
 
 # install dependencies
-npm install --legacy-peer-deps
+npm ci
 
 # build for Chrome
 npm run build:prod:zip:chrome
